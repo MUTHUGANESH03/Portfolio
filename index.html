@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="sytles.css">
+  <title>Portfolio</title>
+
+  <!-- EmailJS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script>
+    (function() {
+        emailjs.init("PBOTwoAt7ZmUgu-nF");  // Your Public Key
+    })();
+  </script>
+</head>
+<body>
+  
+  <header class="header">
+    <a href="#" class="logo">Mg Portfolio</a>
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#internship">Internship</a>
+      <a href="#project">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hi, Myself</h3>
+      <h1>Muthu Ganesh S</h1>
+      <h3>I'm a <span>Software Developer</span></h3>
+      <p>
+        Passionate software developer with experience in building efficient, scalable applications and a focus on delivering high-quality code.
+      </p>
+
+      <div class="social-media">
+        <a href="https://www.linkedin.com/in/muthuganesh-/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/MUTHUGANESH03" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://leetcode.com/u/Ganesh31MG/" target="_blank"><i class="fa-solid fa-code"></i></a>
+      </div>
+
+      <a href="#about" class="btn">Read More</a>
+    </div>
+
+    <div class="home-img">
+      <img src="Photo.png" alt="">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+    
+    <div class="row">
+
+      <div class="image">
+          <img draggable="false" class="tilt" src="about image.jpg" alt="">
+      </div>
+
+      <div class="content">
+          <h3>I'm Muthu Ganesh</h3>
+          <span class="tag">Software Developer</span>
+          <p>
+            As a passionate and dedicated software developer, I aim to leverage my skills in programming, problem-solving, and cutting-edge technology to build innovative and efficient software solutions.I seek opportunities to contribute to dynamic projects, enhance user experiences, and continuously grow in a collaborative environment. My goal is to deliver high-quality, scalable software that meets both business objectives and user needs, while staying adaptable to the ever-evolving tech landscape.
+          </p>
+          
+          <div class="box-container">
+              <div class="box">
+                <p><span> email : </span>muthuganeshmg2004@gmail.com</p>
+                <p><span> place : </span>Ambasamudram, Tirunelveli -627401</p>
+              </div>
+          </div>
+          
+          <div class="resumebtn">
+              <a href="https://drive.google.com/file/d/1GLisR4jsyLYH54j0_Af_oFpb3OHs2TWL/view?usp=sharing"
+                 target="_blank" class="btn">Resume</a>
+          </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+
+      <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
+
+      <div class="container">
+        <div class="row" id="skillsContainer">
+
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/html-5--v1.png"/><span>HTML</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/css3.png"/><span>CSS</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo--v1.png"/><span>JAVA</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/javascript--v1.png"/><span>JAVASCRIPT</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png"/><span>REACT</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/nodejs.png"/><span>NODE.JS</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/fluency/48/000000/node-js.png"/><span>EXPRESS</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/react-native.png"/><span>REACT NATIVE</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/mongodb.png"/><span>MONGODB</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/git.png"/><span>GIT</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/glyph-neue/48/ffffff/github.png"/><span>GITHUB</span></div></div>
+          <div class="bar"><div class="info"><img src="https://img.icons8.com/color/48/000000/figma--v1.png"/><span>FIGMA</span></div></div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- Education -->
+  <section class="education" id="education">
+
+    <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
+
+    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
+
+    <div class="box-container">
+
+      <div class="box">
+          <div class="image">
+          <img draggable="false" src="snsce_1x.jpeg" alt="">
+          </div>
+          <div class="content">
+          <h3>B.E.Computer Science And Technology</h3>
+          <p style="color: #000; font-size: large;">SNS College Of Engineering</p>
+          <h4>2022-2026 | Pursuing</h4>
+          <h3>CGPA: 9.08</h3>
+          </div>
+      </div>
+
+      <div class="box">
+        <div class="image">
+        <img draggable="false" src="avrmv.jpeg" alt="">
+        </div>
+        <div class="content">
+        <h3>Secondary Education (HSC)</h3>
+        <p style="color: #000; font-size: large;">A.V.Rm.V School</p>
+        <h4>2020-2022 | Completed</h4>
+        <h3>Percentage: 84%</h3>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="image">
+        <img draggable="false" src="avrmv.jpeg" alt="">
+        </div>
+        <div class="content">
+        <h3>Secondary Education (SSLC)</h3>
+        <p style="color: #000; font-size: large;">A.V.Rm.V School</p>
+        <h4>2019-2020 | Completed</h4>
+        <h3>Percentage: 95%</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section class="internship-timeline" id="internship">
+      <h2 class="heading">
+          <i class="fa-solid fa-briefcase"></i> Internship & <span>Experience</span>
+      </h2>
+
+      <div class="timeline">
+
+          <div class="timeline-box left">
+              <div class="icon"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="content">
+                  <h3>Product Design Intern</h3>
+                  <h4>SNS iNNovation Hub</h4>
+                  <span class="date">Sep 2024 – Nov 2024 • Coimbatore</span>
+                  <ul>
+                      <li>Designed and prototyped mobile apps using Figma & FlutterFlow, reducing handoff time by 40%.</li> 
+                      <li>Built responsive UIs in React Native, increasing user satisfaction by 30%.</li>
+                  </ul>
+              </div>
+          </div>
+
+          <div class="timeline-box right">
+              <div class="icon"><i class="fa-solid fa-code"></i></div>
+              <div class="content">
+                  <h3>Full Stack Developer Intern</h3>
+                  <h4>Digital Blinc</h4>
+                  <span class="date">June 2024 – July 2024 • Noida</span>
+                  <ul>
+                      <li>Built a full-stack system using React.js & Node.js automating workflows by 100%.</li> 
+                      <li>Developed REST APIs and migrated data for 9+ integrations.</li>
+                  </ul>
+              </div>
+          </div>
+
+      </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="project">
+
+    <h2 class="heading"><i class="fa-solid fa-diagram-project"></i> My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+      <div class="project-box">
+        <i class="fa-solid fa-user-graduate project-icon"></i>
+        <h3>AI-Based Drop-Out Prediction and Counseling System</h3>
+        <p>Developed a machine learning based system to predict potential student dropouts and provide personalized counseling with real-time data insights. Improved retention rate by 45% through accurate risk analysis and smart recommendations.</p>
+        <a href="https://student-dropout-ai.netlify.app/" target="_blank" class="btn">View Project</a>
+      </div>
+
+      <div class="project-box">
+        <i class="fa-solid fa-car project-icon"></i>
+        <h3>Predictive Maintenance AI for Vehicle Fleet</h3>
+        <p>Built an AI-powered predictive maintenance workflow system using n8n and Agentic AI, automating fault detection and reducing manual monitoring by 100%. Enhanced fleet reliability downtime through proactive maintenance alerts.</p>
+        <a href="https://n8n.io" target="_blank" class="btn">View Project</a>
+      </div>
+
+      <div class="project-box">
+        <i class="fa-solid fa-charging-station project-icon"></i>
+        <h3>E-Vehicle Charging Station Locator</h3>
+        <p>Designed and developed a prototype of an E-Vehicle Charging Station Locator app in Figma with intuitive user interface and efficient navigation. Implemented features to enhance user experience and streamline location-based searches..</p>
+        <a href="https://www.figma.com/proto/RMQrDiW5uOMOa3gTjPlJsx/Untitled?type=design&node-id=158-418&t=tIivAcV7TzlGGbFr-1&scaling=scale-down&page-id=36%3A2&starting-point-node-id=438%3A959" target="_blank" class="btn">View Project</a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Achievements -->
+  <section class="achieve-cert-section" id="achievements">
+     <h2 class="heading">
+      <i class="fa-solid fa-award achieve-icon"></i>
+      Achievements & <span>Certifications</span>
+    </h2>
+
+      <div class="achieve-cert-container">
+
+          <div class="achievements-box">
+              <h3><i class="fa-solid fa-trophy"></i> Achievements</h3>
+              <ul>
+                  <li>Conducted a LeetCode Bootcamp as a trainer for 3rd-year CST students, 2025</li> <li>Nominated for All Round Performance Award - SNSCE, 2024</li> <li>Organized the Design Thinking Project Presentation event for 1st-year CST students, 2023</li> <li>Presented a technical paper at Karpagam College of Engineering, 2023</li> <li>8 Hindi Exams - Dakshin Bharat Hindi Prachar Sabha, Chennai</li>
+              </ul>
+          </div>
+
+          <div class="certifications-box">
+              <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
+              <ul>
+                  <li>Application Designer - Infosys, 2025</li> <li>Azure AI Fundamentals (AI-900) - Microsoft, 2025</li> <li>Generative AI Fundamentals - Databricks, 2025</li> <li>Java Full Stack - Wipro, 2025</li> <li>Cloud Computing - NPTEL (Elite), 2024</li> <li>Programming in Java - PrepInsta, 2023</li>
+              </ul>
+          </div>
+
+      </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    
+    <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
+
+    <div class="contact-container">
+
+      <div class="contact-left">
+        <img src="contact.png" alt="Contact Image" draggable="false">
+      </div>
+
+      <div class="contact-right">
+        <form id="contact-form">
+
+          <div class="input-box">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <i class="fas fa-user"></i>
+          </div>
+
+          <div class="input-box">
+            <input type="email" name="email" placeholder="Your Email" required>
+            <i class="fas fa-envelope"></i>
+          </div>
+
+          <div class="input-box">
+            <input type="text" name="phone" placeholder="Phone Number">
+            <i class="fas fa-phone"></i>
+          </div>
+
+          <div class="input-box textarea-box">
+            <textarea name="message" placeholder="Message" required></textarea>
+            <i class="fas fa-comment"></i>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EmailJS Script -->
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        emailjs.sendForm("service_qe166e6", "template_c39xvuo", this)
+        .then(() => {
+            alert("Message Sent Successfully! 🎉");
+            this.reset();
+        }, (error) => {
+            alert("Failed to send message. ❌ Please try again.");
+            console.log(error);
+        });
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3>Muthu Ganesh Portfolio</h3>
+        <p>Thank you for visiting my personal portfolio website. Connect with me over socials.</p> <br> <p>Keep Rising 🚀. Connect with me anytime!</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="#home"><i class="fas fa-chevron-right"></i> Home</a>
+        <a href="#about"><i class="fas fa-chevron-right"></i> About</a>
+        <a href="#skills"><i class="fas fa-chevron-right"></i> Skills</a>
+        <a href="#education"><i class="fas fa-chevron-right"></i> Education</a>
+        <a href="#internship"><i class="fas fa-chevron-right"></i>Internship</a>
+        <a href="#project"><i class="fas fa-chevron-right"></i> Projects</a>
+        <a href="#achievements"><i class="fas fa-chevron-right"></i>Achievements</a>
+        <a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-phone"></i> +91 99653 76768</p>
+        <p><i class="fas fa-envelope"></i> muthuganeshmg2004@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Tirunelveli, India</p>
+
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/muthuganesh-/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/MUTHUGANESH03" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:muthuganeshmg2004@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider">
+
+    <p class="footer-credit">
+      Designed With <i class="fa fa-heart"></i> By <span>Muthu Ganesh</span>
+    </p>
+
+  </footer>
+
+  <a href="#home" id="scroll-top" class="fas fa-angle-up"></a>
+
+</body>
+</html>
